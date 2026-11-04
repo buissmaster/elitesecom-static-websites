@@ -17,9 +17,7 @@ import {
   ShoppingCart,
   Users,
   LayoutDashboard,
-  ShieldCheck,
 } from "lucide-react";
-import { motion } from "framer-motion";
 
 interface AboutPageProps {
   onNavigate: (page: string) => void;
@@ -30,18 +28,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
   const [cardsVisible, setCardsVisible] = useState(false);
   const [offerVisible, setOfferVisible] = useState(false);
   const offerRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-
-    if (params.get("section") === "certificates") {
-      setTimeout(() => {
-        document
-          .getElementById("certificates")
-          ?.scrollIntoView({ behavior: "smooth" });
-      }, 200);
-    }
-  }, []);
 
   useEffect(() => {
     setIsVisible(true);
@@ -108,39 +94,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       barColor: "bg-emerald-400",
       bottomAccent: "bg-emerald-400",
       glowColor: "bg-emerald-300",
-    },
-  ];
-
-  const certificates = [
-    {
-      title: "ISO/IEC 27001:2022",
-      subtitle: "Information Security Management System (ISMS)",
-      description:
-        "Confirms our commitment to protecting information assets through internationally recognized security controls, risk management practices, cybersecurity measures, and secure operational processes.",
-      preview: "/Certifications/ISO_27001_2022.jpeg",
-      file: "/Certifications/ISO_27001_2022.jpeg",
-      image: "/Certifications/iso-27001.webp",
-      type: "image",
-    },
-    {
-      title: "ISO 37001:2025",
-      subtitle: "Anti-Bribery Management System (ABMS)",
-      description:
-        "Ensures ethical business conduct and robust controls to prevent bribery across sales, procurement, partnerships, and all organizational operations.",
-      preview: "/Certifications/ISO 37001 - OMSVISION SOLUTION LLP.jpg",
-      file: "/Certifications/ISO 37001 - OMSVISION SOLUTION LLP.pdf",
-      image: "/Certifications/iso-37001.webp",
-      type: "pdf",
-    },
-    {
-      title: "ISO/IEC 42001:2023",
-      subtitle: "Artificial Intelligence Management System (AIMS)",
-      description:
-        "Demonstrates our commitment to the responsible development, deployment, monitoring, and governance of AI-powered solutions while ensuring transparency, security, and regulatory compliance.",
-      preview: "/Certifications/ISO IEC 42001 - OMSVISION SOLUTION LLP.jpg",
-      file: "/Certifications/ISO IEC 42001 - OMSVISION SOLUTION LLP.pdf",
-      image: "/Certifications/iso-42001.webp",
-      type: "pdf",
     },
   ];
 
@@ -367,100 +320,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
                   {feature.text}
                 </p>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="certificates"
-        className="py-16 bg-gradient-to-b from-white to-slate-50 overflow-hidden"
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="text-center mb-16"
-          >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-50 border border-amber-100 mb-6">
-              <ShieldCheck className="w-4 h-4 text-amber-500" />
-              <span className="text-sm font-semibold text-amber-600">
-                TRUSTED & CERTIFIED
-              </span>
-            </div>
-
-            <h2 className="font-heading font-bold text-4xl lg:text-5xl">
-              Certifications &{" "}
-              <span className="text-[#F4B400]">Compliance</span>
-            </h2>
-
-            <p className="mt-5 text-slate-500 max-w-5xl mx-auto">
-              At <span className="text-[#F4B400]">Elitesecom.ai</span>, we are
-              committed to maintaining the highest standards of ethical business
-              practices, governance, security, and responsible AI management.
-              Our internationally recognized certifications demonstrate our
-              dedication to transparency, compliance, and operational
-              excellence.
-            </p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {certificates.map((cert, index) => (
-              <motion.article
-                key={cert.title}
-                initial={{ opacity: 0, y: 60 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={
-                  {
-                    // duration: 0.6,
-                    // delay: index * 0.15,
-                  }
-                }
-                whileHover={{
-                  y: -12,
-                  // scale: 1.02,
-                }}
-                className="group relative bg-white rounded-[28px] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-100"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-amber-100/0 via-amber-100/0 to-amber-200/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-
-                <div className="relative overflow-hidden bg-slate-50 border-b border-slate-100 p-5">
-                  <img
-                    src={cert.image}
-                    alt={`${cert.title} certification`}
-                    className="w-full h-[220px] object-contain transition-transform duration-700 group-hover:scale-105"
-                  />
-                </div>
-
-                <div className="p-6">
-                  <h3 className="text-xl font-bold mb-2">{cert.title}</h3>
-
-                  <div className="inline-flex items-center px-3 py-1 rounded-full bg-amber-50 border border-amber-100 mb-4">
-                    <span className="text-xs font-semibold text-[#F4B400]">
-                      {cert.subtitle}
-                    </span>
-                  </div>
-
-                  <p className="text-slate-600 text-sm leading-7 mb-5">
-                    {cert.description}
-                  </p>
-
-                  {/* <div className="flex items-center justify-between">
-                    <span className="text-[#F4B400] font-semibold">
-                      View Certificate
-                    </span>
-
-                    <div className="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center group-hover:bg-amber-100 transition-colors">
-                      →
-                    </div>
-                  </div> */}
-                </div>
-
-                <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500" />
-              </motion.article>
             ))}
           </div>
         </div>

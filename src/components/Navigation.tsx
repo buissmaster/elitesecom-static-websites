@@ -68,12 +68,18 @@ export function Navigation({ currentPage, onNavigate }: NavigationProps) {
     { name: "Pricing", page: "pricing" },
   ];
 
+  const isComparePage =
+    currentPage === "comparisonsHub" || currentPage.endsWith("Alt");
+
   const isLinkActive = (link: NavLink) =>
     currentPage === link.page ||
+    (link.page === "security" && currentPage === "amazon-sp-api-security") ||
     (currentPage === "blogdetail" && link.page === "blog") ||
     !!link.children?.some((child) => child.page === currentPage);
 
   const isChildActive = (child: NavChild) => {
+    if (child.page === "security") return currentPage === "security";
+    if (child.page === "comparisonsHub") return isComparePage;
     if (child.page === "services") return currentPage === "services";
     return currentPage === child.page;
   };

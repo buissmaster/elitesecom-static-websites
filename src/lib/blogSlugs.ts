@@ -234,27 +234,32 @@ export const allBlogEntries: BlogEntry[] = [
     slug: makeSlug("amazon-inventory-management-guide-for-sellers"),
     title: "Amazon Inventory Management Guide",
     subtitle:
-      "Amazon suppresses listings that go out of stock more than a few times in a short window — here's how inventory management actually protects your Buy Box eligibility, not just your stock count.",
+      "Learn how to plan replenishment, set reorder points, monitor FBA and FBM stock, and coordinate Amazon inventory across sales channels.",
     category: "Marketplaces",
-    readTime: "7 min",
+    readTime: "10 min",
     date: "May 17, 2026",
     image: "/Marketplace blog/Marketplace 1-1600.webp",
+    seoTitle: "Amazon Inventory Management Guide",
+    metaDescription:
+      "Learn Amazon inventory management best practices, including reorder points, stockout prevention, FBA and FBM inventory planning, and multichannel stock synchronization.",
+    seoKeywords:
+      "Amazon inventory management, Amazon seller inventory management, Amazon inventory management system, Amazon inventory optimization, Amazon inventory planning, Amazon stock management, Amazon FBA inventory management, Amazon FBM inventory management, Amazon inventory replenishment, Amazon inventory forecasting, Amazon stockout prevention, Amazon inventory performance, Amazon Inventory Performance Index, Amazon inventory synchronization, Amazon multichannel inventory management, inventory management software for Amazon sellers, Amazon seller operations, order management system for Amazon sellers",
   },
   {
     id: "mp2",
     slug: makeSlug("flipkart-order-management-best-practices"),
-    title: "Flipkart Order Management",
+    title: "Flipkart Order Management: Best Practices for Sellers",
     subtitle:
       "Efficient Flipkart order management helps sellers process orders on time, maintain accurate inventory, reduce cancellations, and keep fulfillment operations organized as order volume grows.",
     category: "Marketplaces",
     readTime: "6 min",
     date: "May 15, 2026",
     image: "/Marketplace blog/Marketplace 2-1600.webp",
-    seoTitle: "Flipkart Order Management: Complete Guide for Sellers | Elitesecom",
+    seoTitle: "Flipkart Order Management System for Sellers | Elitesecom",
     metaDescription:
-      "Learn Flipkart order management best practices for processing orders, managing inventory, reducing cancellations, handling returns, and streamlining fulfillment.",
+      "Learn Flipkart order management best practices for order processing, inventory accuracy, dispatch, cancellations, returns, and multichannel ecommerce operations.",
     seoKeywords:
-      "Flipkart Order Management, Flipkart order management system, Flipkart order processing, Flipkart seller order management, Flipkart order fulfillment, Flipkart inventory management, Flipkart Seller Hub, Flipkart seller operations, Flipkart OMS, Flipkart multichannel order management, Flipkart orders",
+      "Flipkart order management, Flipkart order management system, Flipkart seller order management, Flipkart order processing, Flipkart order fulfillment, Flipkart inventory management, Flipkart Seller Hub, Flipkart dispatch management, Flipkart seller operations, Flipkart order cancellation management, Flipkart returns management, Flipkart marketplace integration, multichannel order management, ecommerce order management system, order management software for marketplace sellers, inventory synchronization for ecommerce, marketplace order management system",
   },
   {
     id: "mp3",
@@ -272,11 +277,16 @@ export const allBlogEntries: BlogEntry[] = [
     slug: makeSlug("how-to-manage-multiple-marketplaces-from-one-dashboard"),
     title: "Multi-Channel Marketplace Management Guide",
     subtitle:
-      "Sellers on 3+ marketplaces typically spend 8-10 hours a week just switching between seller panels — before they've processed a single order. Here's what actually needs consolidating, and what doesn't.",
+      "Learn how to coordinate marketplace orders, inventory, and fulfillment while keeping listing and catalog work specific to each sales channel.",
     category: "Marketplaces",
     readTime: "8 min",
     date: "May 11, 2026",
     image: "/Marketplace blog/Marketplace 4-1600.webp",
+    seoTitle: "Multi-Channel Marketplace Management Guide | Elitesecom",
+    metaDescription:
+      "Learn how to manage multiple ecommerce marketplaces efficiently with centralized order processing, inventory synchronization, marketplace integrations, and better operational workflows.",
+    seoKeywords:
+      "multi-channel marketplace management, multichannel marketplace management, multi-channel ecommerce management, multichannel ecommerce operations, marketplace management system, multichannel order management, marketplace order management, multi-channel inventory management, marketplace inventory synchronization, multichannel inventory management software, marketplace integration, ecommerce marketplace management, marketplace seller management, centralized order management, ecommerce order management system, marketplace operations management, multi-marketplace selling, marketplace automation software, order management system for ecommerce",
   },
   {
     id: "mp5",
@@ -602,13 +612,18 @@ export const allBlogEntries: BlogEntry[] = [
   {
     id: "inv2",
     slug: makeSlug("safety-stock-what-it-is-and-why-it-matters"),
-    title: "Safety Stock: What It Is and Why It Matters",
+    title: "Safety Stock: What It Is, Formula, and How to Calculate It",
     subtitle:
-      "Master the concept of safety stock and protect your business against demand uncertainty.",
+      "Learn the safety stock formula, compare calculation methods, and choose an inventory buffer based on demand and lead-time uncertainty.",
     category: "Inventory",
-    readTime: "6 min",
+    readTime: "8 min",
     date: "May 12, 2026",
     image: "/Inventory blog/Inv 2-1600.webp",
+    seoTitle: "Safety Stock: Formula, Calculation & Examples | Elitesecom",
+    metaDescription:
+      "Learn what safety stock is, how to calculate safety stock using demand and lead time, and how ecommerce sellers can reduce stockouts and optimize inventory.",
+    seoKeywords:
+      "safety stock, safety stock formula, how to calculate safety stock, safety stock calculation, safety stock in inventory management, inventory safety stock, safety stock level, safety stock examples, safety stock in ecommerce, inventory management, inventory forecasting, demand variability, lead time demand, reorder point, inventory replenishment, stockout prevention, ecommerce inventory management, inventory optimization, inventory buffer stock",
   },
   {
     id: "inv3",
@@ -772,13 +787,18 @@ export const allBlogEntries: BlogEntry[] = [
   {
     id: "oms7",
     slug: makeSlug("cloud-based-oms-vs-traditional-oms"),
-    title: "Cloud-Based OMS vs Traditional OMS",
+    title: "Cloud-Based OMS vs Traditional OMS: Key Differences",
     subtitle:
-      "Compare modern cloud solutions with legacy systems to make the right choice.",
+      "Compare deployment, cost, scalability, security, integrations, and maintenance to choose an OMS that fits your ecommerce operations.",
     category: "OMS",
-    readTime: "6 min",
+    readTime: "10 min",
     date: "May 1, 2026",
     image: "/oms-blog/oms 7-1600.webp",
+    seoTitle: "Cloud-Based OMS vs Traditional OMS: Key Differences | Elitesecom",
+    metaDescription:
+      "Compare cloud-based OMS vs traditional OMS, including deployment, costs, scalability, maintenance, integrations, security, and what ecommerce sellers should consider.",
+    seoKeywords:
+      "cloud-based OMS vs traditional OMS, cloud-based order management system, traditional order management system, cloud-based OMS, cloud OMS, OMS software, order management system for ecommerce, cloud-based order management system benefits, cloud vs on-premise OMS, ecommerce order management software, modern order management system, multichannel order management system, cloud-based inventory management, ecommerce automation, OMS implementation, order management system comparison, cloud-based ecommerce software, legacy order management system",
   },
   {
     id: "oms8",
@@ -1037,13 +1057,18 @@ export const allBlogEntries: BlogEntry[] = [
   {
     id: "cmp2",
     slug: makeSlug("oms-vs-warehouse-management-system-wms"),
-    title: "OMS vs WMS Comparison",
+    title: "OMS vs WMS: Understanding the Key Differences",
     subtitle:
       "Understand how OMS and WMS differ, complement each other, and work together in modern ecommerce.",
     category: "Comparisons",
     readTime: "9 min",
     date: "May 10, 2026",
     image: "/Comparisons blog/CMP 2-1600.webp",
+    seoTitle: "OMS vs WMS: Key Differences, Features & Comparison | Elitesecom",
+    metaDescription:
+      "Understand the difference between OMS and WMS, compare their features and responsibilities, and learn how both systems work together to improve ecommerce order fulfillment.",
+    seoKeywords:
+      "OMS vs WMS, OMS vs WMS comparison, Order Management System vs Warehouse Management System, difference between OMS and WMS, OMS vs WMS difference, what is OMS and WMS, Order Management System, Warehouse Management System, ecommerce order management system, warehouse management software, OMS and WMS integration, OMS WMS integration, order fulfillment management, ecommerce warehouse operations, inventory management system, multichannel order management, order processing, inventory synchronization, warehouse operations, stock management, picking and packing, dispatch management, order fulfillment, returns management, marketplace integrations, real-time inventory visibility, multichannel ecommerce operations",
   },
   {
     id: "cmp3",
@@ -1059,13 +1084,18 @@ export const allBlogEntries: BlogEntry[] = [
   {
     id: "cmp4",
     slug: makeSlug("oms-vs-excel-based-operations-management"),
-    title: "OMS vs Excel Comparison",
+    title: "OMS vs Excel: Why Growing Ecommerce Businesses Outgrow Spreadsheets",
     subtitle:
-      "Why growing businesses outgrow spreadsheets and when to make the switch to a proper OMS.",
+      "Compare spreadsheet-based order tracking with an OMS and learn when growing ecommerce operations may need a more centralized workflow.",
     category: "Comparisons",
     readTime: "7 min",
     date: "May 6, 2026",
     image: "/Comparisons blog/CMP 4-1600.webp",
+    seoTitle: "OMS vs Excel: When to Switch to an Order Management System | Elitesecom",
+    metaDescription:
+      "Compare OMS vs Excel for ecommerce order management. Learn the limitations of spreadsheets, the benefits of centralized order processing, and when to switch.",
+    seoKeywords:
+      "OMS vs Excel, OMS vs Excel comparison, Order Management System vs Excel, Excel vs order management system, order management system for ecommerce, ecommerce order management system, Excel order management, ecommerce order tracking in Excel, inventory management in Excel, spreadsheet order management, automated order management system, multichannel order management, order management software for ecommerce, when to switch from Excel to OMS, manual vs automated order management, order processing, marketplace orders, inventory synchronization, stock discrepancies, manual data entry, order tracking, order fulfillment, order status updates, returns management, payment reconciliation, multichannel selling, operational efficiency, human error, centralized order visibility, ecommerce business growth, marketplace integrations, workflow automation",
   },
   // Reconciliation (5)
   {

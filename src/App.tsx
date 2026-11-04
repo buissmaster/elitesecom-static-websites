@@ -17,8 +17,8 @@ import { DemoPage } from "./pages/DemoPage";
 import { CustomersPage } from "./pages/CustomersPage";
 import { TermsPage } from "./pages/TermsPage";
 import { PrivacyPage } from "./pages/PrivacyPage";
-import { TeamPage } from "./pages/TeamPage";
 import { SecurityPage } from "./pages/SecurityPage";
+import { TeamPage } from "./pages/TeamPage";
 import { AmazonSpApiSecurityPage } from "./pages/AmazonSpApiSecurityPage";
 import { AmazonIntegrationPage } from "./pages/AmazonIntegrationPage";
 import { Toaster } from "./components/ui/sonner";
@@ -166,14 +166,14 @@ function App() {
       case "terms":
         return <TermsPage />;
       case "privacy":
-        return <PrivacyPage onNavigate={handleNavigate} />;
+        return <PrivacyPage />;
+      case "security":
+        return <SecurityPage onNavigate={handleNavigate} />;
       // case "refund":
       //   return <RefundPage />;
     
       case "team":
         return <TeamPage onNavigate={handleNavigate} />;
-      case "security":
-        return <SecurityPage onNavigate={handleNavigate} />;
       case "amazon-sp-api-security":
         return <AmazonSpApiSecurityPage onNavigate={handleNavigate} />;
       case "amazon-integration":

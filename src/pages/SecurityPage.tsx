@@ -63,7 +63,15 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
 
   useEffect(() => {
     setIsVisible(true);
-    window.scrollTo(0, 0);
+    if (window.location.hash === "#amazon-sp-api-security") {
+      window.setTimeout(() => {
+        document
+          .getElementById("amazon-sp-api-security")
+          ?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    } else {
+      window.scrollTo(0, 0);
+    }
   }, []);
 
   return (
@@ -103,7 +111,7 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* SOC 2 Type II */}
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -113,8 +121,8 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
               >
                 <div className="flex items-center justify-center mx-auto mb-4">
                   <img
-                    src="/soc icon.png"
-                    alt="SOC 2 Type II"
+                    src="/soc%20icon.png"
+                    alt="SOC 2 Type II security badge"
                     className="w-16 h-16 object-contain"
                   />
                 </div>
@@ -135,7 +143,7 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
               >
                 <div className="flex items-center justify-center mx-auto mb-4">
                   <img
-                    src="/iso icon.png"
+                    src="/Certifications/iso%2027001.png"
                     alt="ISO/IEC 27001:2022"
                     className="w-16 h-16 object-contain"
                   />
@@ -156,8 +164,8 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
               >
                 <div className="flex items-center justify-center mx-auto mb-4">
                   <img
-                    src="/vapt icon.png"
-                  alt="VAPT"
+                    src="/vapt%20icon.png"
+                    alt="Vulnerability assessment and penetration testing badge"
                     className="w-16 h-16 object-contain"
                   />
                 </div>
@@ -177,9 +185,9 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
               >
                 <div className="flex items-center justify-center mx-auto mb-4">
                   <img
-                    src="/gdpr icon.png"
-                    alt="GDPR"
-                    className="w-16 h-18 object-contain"
+                    src="/gdpr%20icon.png"
+                    alt="GDPR data protection badge"
+                    className="w-16 h-16 object-contain"
                   />
                 </div>
                 <div className="mb-2">
@@ -188,6 +196,57 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
                 <p className="text-slate-600 text-sm">
                   General Data Protection Regulation compliance is currently in
                   progress to strengthen data privacy and protection practices.
+                </p>
+              </motion.div>
+
+              {/* ISO 37001:2025 */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.5 }}
+                className="bg-gradient-to-br from-slate-50 to-white border border-slate-200 rounded-2xl p-8 text-center hover:shadow-lg transition-shadow"
+              >
+                <div className="flex items-center justify-center mx-auto mb-4">
+                  <img
+                    src="/Certifications/iso%2037001.png"
+                    alt="ISO 37001:2025 certification"
+                    className="w-16 h-16 object-contain"
+                  />
+                </div>
+                <h3 className="font-bold text-xl mb-2">ISO 37001:2025</h3>
+                <div className="mb-3 text-xs font-semibold text-slate-500">
+                  Anti-Bribery Management System (ABMS)
+                </div>
+                <p className="text-slate-600 text-sm">
+                  Ensures ethical business conduct and robust controls to
+                  prevent bribery across sales, procurement, partnerships, and
+                  all organizational operations.
+                </p>
+              </motion.div>
+
+              {/* ISO/IEC 42001:2023 */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.6 }}
+                className="bg-gradient-to-br from-slate-50 to-white border border-slate-200 rounded-2xl p-8 text-center hover:shadow-lg transition-shadow"
+              >
+                <div className="flex items-center justify-center mx-auto mb-4">
+                  <img
+                    src="/Certifications/iso%2042001.png"
+                    alt="ISO/IEC 42001:2023 certification"
+                    className="w-16 h-16 object-contain"
+                  />
+                </div>
+                <h3 className="font-bold text-xl mb-2">ISO/IEC 42001:2023</h3>
+                <div className="mb-3 text-xs font-semibold text-slate-500">
+                  Artificial Intelligence Management System (AIMS)
+                </div>
+                <p className="text-slate-600 text-sm">
+                  Demonstrates our commitment to the responsible development,
+                  deployment, monitoring, and governance of AI-powered
+                  solutions while ensuring transparency, security, and
+                  regulatory compliance.
                 </p>
               </motion.div>
             </div>
@@ -297,7 +356,7 @@ export function SecurityPage({ onNavigate }: SecurityPageProps) {
         </section>
 
         {/* Section 3: Amazon SP-API Security Reference */}
-        <section className="py-16 bg-white">
+        <section id="amazon-sp-api-security" className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <Card className="border-gold/20 shadow-lg">
               <CardContent className="p-8">

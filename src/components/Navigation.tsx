@@ -246,11 +246,11 @@ export function Navigation({ currentPage, onNavigate }: NavigationProps) {
             {/* Desktop Contact CTA */}
             <div className="hidden lg:flex items-center gap-2">
               <AppLink
-                page="contact"
+                page="demo"
                 onNavigate={handleNavClick}
                 className="site-shell-cta relative px-6 py-2.5 rounded-full bg-slate-900 text-white font-medium transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-lg hover:shadow-slate-900/20 hover:bg-gold hover:text-slate-900 outline-none"
               >
-                Contact Us
+                Book Demo
               </AppLink>
             </div>
 
@@ -412,11 +412,11 @@ export function Navigation({ currentPage, onNavigate }: NavigationProps) {
                   className="pt-6 mt-4 border-t border-slate-100"
                 >
                   <AppLink
-                    page="contact"
+                    page="demo"
                     onNavigate={handleNavClick}
                     className="block w-full text-center px-6 py-3.5 rounded-full bg-slate-900 text-white text-base font-semibold transition-all duration-300 hover:bg-gold hover:text-slate-900 active:scale-95 shadow-lg shadow-slate-900/10 outline-none"
                   >
-                    Contact Us
+                    Book Demo
                   </AppLink>
                 </motion.div>
               </div>

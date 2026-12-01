@@ -523,7 +523,7 @@ export function PricingPage({ onNavigate }: PricingPageProps) {
                   <h3 className="font-heading font-semibold text-xl mb-4">
                     Quick Contact
                   </h3>
-                  <div className="grid sm:grid-cols-2 gap-4">
+                  <div className="grid gap-4">
                     <a
                       href="mailto:contact@elitesecom.ai"
                       className="flex items-center gap-4 p-4 rounded-xl bg-slate-50 hover:bg-gold-50 transition-all duration-300 group"
@@ -534,19 +534,6 @@ export function PricingPage({ onNavigate }: PricingPageProps) {
                       <div>
                         <p className="text-sm text-slate-500">Email</p>
                         <p className="font-medium">contact@elitesecom.ai</p>
-                      </div>
-                    </a>
-
-                    <a
-                      href="tel:+919403893414"
-                      className="flex items-center gap-4 p-4 rounded-xl bg-slate-50 hover:bg-gold-50 transition-all duration-300 group"
-                    >
-                      <div className="w-12 h-12 rounded-xl bg-gold-100 flex items-center justify-center transition-all duration-300 group-hover:bg-gold group-hover:scale-110 group-hover:rotate-6">
-                        <Phone className="w-6 h-6 text-gold transition-all duration-300 group-hover:text-white" />
-                      </div>
-                      <div>
-                        <p className="text-sm text-slate-500">Phone</p>
-                        <p className="font-medium">+91 94038 93414</p>
                       </div>
                     </a>
                   </div>

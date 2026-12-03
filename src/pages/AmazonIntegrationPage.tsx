@@ -7,6 +7,7 @@ import {
   FileText,
   RotateCcw,
   Calculator,
+  Headset,
   ShieldCheck,
   CheckCircle,
   KeyRound,
@@ -227,6 +228,38 @@ export function AmazonIntegrationPage({
               </div>
             ))}
           </div>
+
+          {/* Amazon Support Case Management — full width card */}
+          <div className="mt-6 w-full bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-sm hover:shadow-lg transition-shadow">
+            <div className="grid lg:grid-cols-2 gap-8 items-start">
+              <div>
+                <div className="w-12 h-12 bg-gold/10 rounded-xl flex items-center justify-center mb-4">
+                  <Headset className="w-6 h-6 text-gold-600" />
+                </div>
+                <h3 className="font-semibold text-xl mb-2">
+                  Amazon Support Case Management
+                </h3>
+                <p className="text-slate-600 text-sm leading-relaxed">
+                  Track your Amazon Seller Central support cases from the same
+                  dashboard where you manage orders, inventory and settlements.
+                  Requires the Selling Partner Support (Restricted) permission.
+                </p>
+              </div>
+              <ul className="space-y-3">
+                {[
+                  "View all your Amazon support cases with status, category and last update",
+                  "Search cases and open the full case history, including correspondence with Amazon support",
+                  "Link a case to the related order, SKU or settlement in Elitesecom so your team has full context",
+                  "Raise a new case with one click: Elitesecom opens Seller Central's Contact Us page, where the case is created directly with Amazon",
+                ].map((point) => (
+                  <li key={point} className="flex items-start gap-2 text-sm text-slate-600">
+                    <CheckCircle className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -279,6 +312,26 @@ export function AmazonIntegrationPage({
                   [
                     "Selling Partner Insights",
                     "Seller account & order insights",
+                  ],
+                  [
+                    "Selling Partner Support (Restricted)",
+                    "Amazon support case dashboard: view, search and track your own Seller Central cases and their correspondence inside Elitesecom",
+                  ],
+                  [
+                    "Amazon Fulfillment",
+                    "FBA inventory, inbound shipment and fulfillment status visibility alongside your own warehouse stock",
+                  ],
+                  [
+                    "Amazon Warehousing and Distribution",
+                    "AWD inventory levels and inbound shipment tracking for replenishment planning",
+                  ],
+                  [
+                    "Brand Analytics",
+                    "Search term, repeat purchase and market basket reports for brand-registered sellers",
+                  ],
+                  [
+                    "Notifications in Seller Central",
+                    "Elitesecom alerts (sync errors, low stock, reconciliation issues) shown in Seller Central",
                   ],
                 ].map(([role, feature]) => (
                   <tr key={role} className="hover:bg-slate-50">

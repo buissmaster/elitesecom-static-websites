@@ -220,7 +220,7 @@ function PlanCard({
         </div>
 
         {/* Price */}
-        {/* <div className="mb-1">
+        <div className="mb-1">
           <span className="text-4xl sm:text-5xl font-extrabold  tracking-tight">
             {plan.price}
           </span>
@@ -230,10 +230,10 @@ function PlanCard({
           style={{ color: plan.theme.primaryDark }}
         >
           {plan.priceSub}
-        </p> */}
+        </p>
 
         {/* Order info row */}
-        {/* <div className="flex items-center gap-3 mb-4 pb-4 border-b border-slate-100">
+        <div className="flex items-center gap-3 mb-4 pb-4 border-b border-slate-100">
           <span className="text-sm font-semibold text-slate-700">
             {plan.orderLimit}
           </span>
@@ -244,7 +244,7 @@ function PlanCard({
           >
             {plan.perOrder}
           </span>
-        </div> */}
+        </div>
 
         {/* Description */}
         <p className="text-sm text-slate-500 mb-6 leading-relaxed">

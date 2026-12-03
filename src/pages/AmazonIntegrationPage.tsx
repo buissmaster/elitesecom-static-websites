@@ -110,7 +110,9 @@ export function AmazonIntegrationPage({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div
             className={`text-center max-w-3xl mx-auto transition-all duration-700 ${
-              isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+              isVisible
+                ? "opacity-100 translate-y-0"
+                : "opacity-0 translate-y-8"
             }`}
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/10 text-gold-700 text-sm font-medium mb-6">
@@ -250,14 +252,30 @@ export function AmazonIntegrationPage({
                   "View all your Amazon support cases with status, category and last update",
                   "Search cases and open the full case history, including correspondence with Amazon support",
                   "Link a case to the related order, SKU or settlement in Elitesecom so your team has full context",
-                  "Raise a new case with one click: Elitesecom opens Seller Central's Contact Us page, where the case is created directly with Amazon",
                 ].map((point) => (
-                  <li key={point} className="flex items-start gap-2 text-sm text-slate-600">
+                  <li
+                    key={point}
+                    className="flex items-start gap-2 text-sm text-slate-600"
+                  >
                     <CheckCircle className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
                     <span>{point}</span>
                   </li>
                 ))}
               </ul>
+            </div>
+            <div className="mt-6 pt-6 border-t border-slate-100">
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 mb-2">
+                How your case data is used
+              </p>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Elitesecom retrieves only your own support cases, and only after
+                you authorize access in Seller Central. Case details and
+                correspondence are shown only to your authorized team members
+                and used only to help you track and resolve your Amazon cases.
+                They are never shared with other sellers or third parties,
+                never used for marketing, and are encrypted in transit and at
+                rest. Case data is deleted when you revoke access.
+              </p>
             </div>
           </div>
         </div>
@@ -346,9 +364,10 @@ export function AmazonIntegrationPage({
           </div>
           <p className="text-xs text-slate-500 mt-4">
             Restricted roles are requested only because the corresponding
-            features require them. Buyer personal information received under
-            restricted roles is used solely for order fulfillment, shipping, and
-            invoicing as described on this page.
+            features require them. Buyer personal information is used solely for
+            order fulfillment, shipping and invoicing, and support case data
+            solely for showing sellers their own Amazon support cases, as
+            described on this page.
           </p>
         </div>
       </section>
@@ -388,6 +407,14 @@ export function AmazonIntegrationPage({
                     <span>
                       Amazon data is encrypted in transit and at rest, and is
                       never sold, rented, or used for advertising.
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
+                    <span>
+                      Amazon support case details and correspondence are used
+                      only to display the seller's own cases to their authorized
+                      users, and are deleted when access is revoked.
                     </span>
                   </li>
                 </ul>

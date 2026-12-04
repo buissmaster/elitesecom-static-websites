@@ -312,8 +312,7 @@ export function PricingPage({ onNavigate }: PricingPageProps) {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const url =
-      "https://krljwwj3qkhqmlq3aqw76xnttm0mcsgp.lambda-url.ap-south-1.on.aws/";
+    const url = "https://public-website-api.elitesecom.ai/";
     const payload = {
       actionType: "contactUs",
       name: formData.name,
